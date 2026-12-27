@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.3",
+  "versionCode": 18,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Update notification na ashar bug fix."
+  "notes": "Notification permission option e click korle obostha bujhiye debe."
 }
