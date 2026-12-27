@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "4.7",
+  "versionCode": 32,
+  "versionName": "4.8",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Master theke on/off korle ekhon sathe sathe button-eo dekhabe, ar app-e change korle Master-eo update hobe \u2014 two-way sync fix."
+  "notes": "Asol brand logo, power button ON lekha thik, Home ekdom clean \u2014 permission deya thakle ar dekhabe na."
 }
