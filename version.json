@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "4.6",
+  "versionCode": 31,
+  "versionName": "4.7",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Update notification ekhon druto asbe, platform grid (FB/YT/IG/TikTok/Snapchat/X), hothat toast bondho."
+  "notes": "Master theke on/off korle ekhon sathe sathe button-eo dekhabe, ar app-e change korle Master-eo update hobe \u2014 two-way sync fix."
 }
