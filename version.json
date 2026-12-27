@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "6.9",
+  "versionCode": 46,
+  "versionName": "6.10",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Main button-i sob: boro button OFF thakle niche platform ON thakleo kichu block hobe na, tile gulo dim dekhabe. Main ON korlei preset onujayi kaj shuru."
+  "notes": "Uninstall protection fix: ON korlei code Master-e sathe sathe jabe, code chara OFF hobe na. App update kore ekbar khulo."
 }
