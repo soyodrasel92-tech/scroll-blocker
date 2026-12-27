@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "6.1",
+  "versionCode": 38,
+  "versionName": "6.2",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Prothom screen ekhon chhoto \u2014 shudhu ek line ar Privacy Policy link, lomba lekha nai. Ekbar sommot hole ar kokhono ashbe na."
+  "notes": "Privacy Policy link ekhon alada orange rong e, click korlei policy khulbe. Permission screen e shudhu simple lekha — Need location permission / Need notification permission."
 }
