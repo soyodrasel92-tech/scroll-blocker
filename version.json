@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5",
+  "versionCode": 10,
+  "versionName": "2.6",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Fix: link er video theke scroll kore porer Reel/Short ele sathe sathe block hobe. Shudhu linked video tai cholbe."
+  "notes": "App e dhuklei notification permission chaibe. Link er video theke scroll kore porer Reel ele block hobe."
 }
