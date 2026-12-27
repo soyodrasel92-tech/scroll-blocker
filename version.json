@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "6.7",
+  "versionCode": 44,
+  "versionName": "6.8",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Uninstall protection ekhon code diye bondho hobe — 6 songkhar code owner er kache thakbe, app e dekha jabe na. Code chara protection bondho hobe na."
+  "notes": "Platform block ON thakle switch ar tile ekhon sposhto sobuj hobe — YouTube/Facebook jeta ON, seta dekhei bojha jabe. OFF thakle grey."
 }
