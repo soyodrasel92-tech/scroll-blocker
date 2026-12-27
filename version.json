@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.8",
+  "versionCode": 23,
+  "versionName": "3.9",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Update download ekhon tin pothe hobe \u2014 ekta fail hole arekta diye download hobe."
+  "notes": "Device registry jog holo \u2014 Master app theke device dekha, notification ar remote fix kora jabe."
 }
