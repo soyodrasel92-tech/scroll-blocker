@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "4.2",
+  "versionCode": 27,
+  "versionName": "4.3",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Calm teal redesign: notun Home dashboard, Blocker/Focus tab, breathing block screen, onboarding, uninstall protection."
+  "notes": "Master app theke sob toggle on/off + uninstall protection control. Prothombar policy confirm, tarpor location, tarpor notification permission."
 }
