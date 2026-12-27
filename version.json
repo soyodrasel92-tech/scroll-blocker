@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.6",
+  "versionCode": 11,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "App e dhuklei notification permission chaibe. Link er video theke scroll kore porer Reel ele block hobe."
+  "notes": "Notun: homepage e ektana scroll korte thakle dhore Facebook/YouTube theke ber kore debe. Somoy Settings theke beche neya jabe."
 }
