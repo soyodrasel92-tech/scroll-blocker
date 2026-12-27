@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "6.11",
+  "versionCode": 48,
+  "versionName": "6.12",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Facebook Lite-e Reels block ekhon kaj korbe. Update kore Lite-e Reels khule test koro."
+  "notes": "Facebook ar Facebook Lite ekhon alada alada on/off kora jabe. Home-e notun Facebook Lite tile esheche."
 }
