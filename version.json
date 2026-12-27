@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.7",
+  "versionCode": 12,
+  "versionName": "2.8",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Notun: homepage e ektana scroll korte thakle dhore Facebook/YouTube theke ber kore debe. Somoy Settings theke beche neya jabe."
+  "notes": "Home page e Notification permission row jog hoyeche \u2014 status dekha jabe, tap korlei permission deya jabe."
 }
