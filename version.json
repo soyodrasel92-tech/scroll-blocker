@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "6.8",
+  "versionCode": 45,
+  "versionName": "6.9",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Platform block ON thakle switch ar tile ekhon sposhto sobuj hobe — YouTube/Facebook jeta ON, seta dekhei bojha jabe. OFF thakle grey."
+  "notes": "Main button-i sob: boro button OFF thakle niche platform ON thakleo kichu block hobe na, tile gulo dim dekhabe. Main ON korlei preset onujayi kaj shuru."
 }
