@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.3",
+  "versionCode": 8,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/scroll-blocker/main/ScrollBlocker.apk.b64",
-  "notes": "Update ekhon release er koyek second er moddhei app e ashbe, ar notun update ele notification ashbe. Back button ar link video fix o ache."
+  "notes": "Update ekhon release er koyek second ei app e ashbe + notification ashbe. Feed refresh er porer video o block hobe. Back button ar link video fix ache."
 }
